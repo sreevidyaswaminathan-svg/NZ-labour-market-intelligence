@@ -45,10 +45,15 @@ Prediction intervals were included to communicate forecast uncertainty.
 
 **Power BI Dashboard**
 
-National Labour Market Overview
-Gender Gap Analysis
-Moving Average Analysis
-Unemployment Forecast
+****National Labour Market Overview ****
+<img width="1162" height="677" alt="Overview" src="https://github.com/user-attachments/assets/ff1eab18-2609-417b-829f-a775f2b5cac1" />
+**Gender Gap Analysis**
+<img width="1147" height="657" alt="Gender Gap Analysis" src="https://github.com/user-attachments/assets/9b35b686-2ef5-43c9-a2cc-fb7f698e2adc" />
+**Moving Average Analysis**
+<img width="1086" height="577" alt="Moving Average analysis" src="https://github.com/user-attachments/assets/2e0c9f6e-2712-44fc-8929-fd8ef3feeddf" />
+**Unemployment Forecast**
+<img width="1117" height="482" alt="Forecast" src="https://github.com/user-attachments/assets/e85c6bf8-5c40-4992-89e5-85b216f1287f" />
+
 
 **Limitations**
 
